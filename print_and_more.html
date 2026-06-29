@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Print & More Beirut | Custom Printing, Stickers, Neon Signs & More</title>
+<meta name="description" content="All things custom made in Beirut. Stickers, Neon Signs, Packaging, Printing, Textile, DTF, UV, 3D Printing, Canvas, Photo Frames, T-Shirts and more. Located in Beirut.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0d0d0d;
+  --card:#161616;
+  --border:#242424;
+  --white:#f0f0f0;
+  --muted:#666;
+  --pink:#ff2d78;
+  --yellow:#ffe033;
+  --cyan:#00e5ff;
+  --green:#00ff88;
+  --purple:#b44aff;
+  --text:#e8e8e8;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Space Grotesk',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.6}
+img{display:block;width:100%;object-fit:cover}
+
+/* ─── NAV ─── */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 48px;height:64px;display:flex;align-items:center;justify-content:space-between;transition:background .3s}
+nav.scrolled{background:rgba(13,13,13,0.96);backdrop-filter:blur(20px);border-bottom:1px solid var(--border)}
+.nav-logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.nav-logo-icon{width:40px;height:40px;border-radius:8px;background:linear-gradient(135deg,var(--pink),var(--yellow));display:flex;align-items:center;justify-content:center;font-family:'Syne',sans-serif;font-weight:800;font-size:12px;color:#000;letter-spacing:-0.5px}
+.nav-logo-name{font-family:'Syne',sans-serif;font-size:17px;font-weight:800;color:var(--white);letter-spacing:-.3px}
+.nav-logo-name span{color:var(--pink)}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links a{text-decoration:none;font-size:13px;font-weight:500;color:var(--muted);transition:color .2s;letter-spacing:.3px}
+.nav-links a:hover{color:var(--white)}
+.nav-cta{background:var(--pink);color:#fff;padding:10px 24px;border-radius:6px;font-size:13px;font-weight:600;text-decoration:none;letter-spacing:.5px;transition:opacity .2s}
+.nav-cta:hover{opacity:.85}
+
+/* ─── HERO ─── */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:80px 48px}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg-inner{width:100%;height:100%;background:linear-gradient(135deg,#0d0d0d 0%,#110a1a 50%,#0d0d0d 100%)}
+.hero-glow-1{position:absolute;top:-100px;right:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(255,45,120,0.12),transparent 70%);border-radius:50%}
+.hero-glow-2{position:absolute;bottom:-100px;left:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(0,229,255,0.08),transparent 70%);border-radius:50%}
+.hero-glow-3{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:800px;height:800px;background:radial-gradient(circle,rgba(180,74,255,0.05),transparent 70%);border-radius:50%}
+.hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,45,120,0.1);border:1px solid rgba(255,45,120,0.25);border-radius:100px;padding:6px 14px;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--pink);margin-bottom:24px}
+.hero-tag-dot{width:6px;height:6px;border-radius:50%;background:var(--pink);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'Syne',sans-serif;font-size:72px;font-weight:800;line-height:1;letter-spacing:-2px;margin-bottom:20px;color:var(--white)}
+.hero h1 .g1{color:var(--pink)}
+.hero h1 .g2{color:var(--yellow)}
+.hero-sub{font-size:17px;color:var(--muted);line-height:1.75;margin-bottom:36px;max-width:460px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-primary{background:var(--pink);color:#fff;padding:14px 32px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;letter-spacing:.5px;transition:all .2s;display:inline-block}
+.btn-primary:hover{opacity:.85;transform:translateY(-1px)}
+.btn-wa{background:rgba(37,211,102,.15);color:#25d366;border:1px solid rgba(37,211,102,.3);padding:14px 32px;border-radius:8px;font-size:14px;font-weight:600;text-decoration:none;transition:all .2s;display:inline-block}
+.btn-wa:hover{background:rgba(37,211,102,.25)}
+.hero-right{display:flex;flex-direction:column;gap:12px}
+.hero-services-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.hs-card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px;transition:border-color .2s}
+.hs-card:hover{border-color:rgba(255,45,120,.3)}
+.hs-icon{font-size:22px;margin-bottom:8px}
+.hs-name{font-size:13px;font-weight:600;color:var(--white)}
+.hs-sub{font-size:11px;color:var(--muted);margin-top:2px}
+.hero-info-strip{display:flex;align-items:center;gap:20px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:14px 18px}
+.hi-item{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.hi-dot{width:6px;height:6px;border-radius:50%;background:var(--green)}
+.hi-item.open{color:var(--green);font-weight:600}
+
+/* ─── TICKER ─── */
+.ticker{overflow:hidden;padding:14px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:rgba(255,255,255,.02)}
+.ticker-track{display:inline-flex;white-space:nowrap;animation:ticker 20s linear infinite}
+.ticker-item{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);padding:0 32px}
+.ticker-sep{color:var(--pink)}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ─── SECTIONS ─── */
+.section{padding:100px 48px}
+.sec-inner{max-width:1200px;margin:0 auto}
+.sec-tag{font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--pink);margin-bottom:14px;display:flex;align-items:center;gap:12px}
+.sec-tag::after{content:'';width:32px;height:1px;background:var(--pink);opacity:.5}
+.sec-title{font-family:'Syne',sans-serif;font-size:52px;font-weight:800;line-height:1.05;letter-spacing:-1px;color:var(--white)}
+.sec-title em{font-style:normal;color:var(--pink)}
+.sec-sub{font-size:16px;color:var(--muted);line-height:1.8;max-width:520px;margin-top:12px}
+
+/* ─── SERVICES ─── */
+.srv-section{background:var(--card)}
+.srv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:64px}
+.srv-card{background:var(--bg);padding:32px 28px;border:1px solid var(--border);position:relative;overflow:hidden;transition:all .3s;cursor:default}
+.srv-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:2px;background:var(--pink);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.srv-card:hover{background:var(--card);border-color:rgba(255,45,120,.2)}
+.srv-card:hover::after{transform:scaleX(1)}
+.srv-card:nth-child(2)::after{background:var(--yellow)}
+.srv-card:nth-child(3)::after{background:var(--cyan)}
+.srv-card:nth-child(4)::after{background:var(--purple)}
+.srv-card:nth-child(5)::after{background:var(--green)}
+.srv-card:nth-child(6)::after{background:var(--pink)}
+.srv-card:nth-child(7)::after{background:var(--yellow)}
+.srv-card:nth-child(8)::after{background:var(--cyan)}
+.srv-emoji{font-size:32px;margin-bottom:16px}
+.srv-name{font-family:'Syne',sans-serif;font-size:18px;font-weight:700;color:var(--white);margin-bottom:8px}
+.srv-desc{font-size:13px;color:var(--muted);line-height:1.7}
+
+/* ─── GALLERY ─── */
+.gallery-sec{background:var(--bg)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:64px}
+.gallery-cell{position:relative;overflow:hidden;aspect-ratio:1/1;background:var(--card)}
+.gallery-cell img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.gallery-cell:hover img{transform:scale(1.06)}
+.gallery-cell-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(13,13,13,.8),transparent);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:20px}
+.gallery-cell:hover .gallery-cell-overlay{opacity:1}
+.gallery-cell-label{font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--white)}
+.gallery-big{grid-column:span 2;aspect-ratio:2/1}
+
+/* ─── WHY US ─── */
+.why-sec{background:var(--card)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
+.why-card{background:var(--bg);border:1px solid var(--border);border-radius:12px;padding:28px;transition:border-color .2s}
+.why-card:hover{border-color:rgba(255,45,120,.25)}
+.why-icon{font-size:28px;margin-bottom:14px}
+.why-title{font-family:'Syne',sans-serif;font-size:17px;font-weight:700;color:var(--white);margin-bottom:8px}
+.why-text{font-size:13px;color:var(--muted);line-height:1.7}
+
+/* ─── CONTACT ─── */
+.contact-sec{background:var(--bg)}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-top:64px}
+.contact-info{display:flex;flex-direction:column;gap:20px}
+.ci-item{display:flex;align-items:flex-start;gap:16px;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:20px}
+.ci-icon{width:44px;height:44px;border-radius:8px;background:rgba(255,45,120,.1);border:1px solid rgba(255,45,120,.2);display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.ci-label{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--pink);margin-bottom:4px}
+.ci-value{font-size:14px;color:var(--text);line-height:1.6}
+.ci-value a{color:var(--pink);text-decoration:none}
+.contact-form{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:36px}
+.cf-title{font-family:'Syne',sans-serif;font-size:22px;font-weight:800;color:var(--white);margin-bottom:24px;padding-bottom:18px;border-bottom:1px solid var(--border)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.form-row.full{grid-template-columns:1fr}
+.flabel{display:block;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.finput,.fselect,.ftextarea{width:100%;background:var(--bg);border:1px solid var(--border);border-radius:7px;padding:11px 14px;font-size:14px;color:var(--text);font-family:'Space Grotesk',sans-serif;outline:none;transition:border-color .2s;-webkit-appearance:none}
+.finput:focus,.fselect:focus,.ftextarea:focus{border-color:var(--pink)}
+.ftextarea{resize:vertical;min-height:100px}
+.fselect option{background:var(--card)}
+.fsubmit{width:100%;background:var(--pink);color:#fff;border:none;border-radius:8px;padding:15px;font-size:14px;font-weight:600;letter-spacing:.5px;cursor:pointer;font-family:'Space Grotesk',sans-serif;transition:opacity .2s;margin-top:8px}
+.fsubmit:hover{opacity:.85}
+.f-or{text-align:center;font-size:11px;color:var(--muted);margin:14px 0;position:relative}
+.f-or::before,.f-or::after{content:'';position:absolute;top:50%;width:38%;height:1px;background:var(--border)}
+.f-or::before{left:0}.f-or::after{right:0}
+.fwa{display:block;text-align:center;background:rgba(37,211,102,.1);color:#25d366;border:1px solid rgba(37,211,102,.3);border-radius:8px;padding:14px;font-size:14px;font-weight:600;text-decoration:none;transition:all .2s}
+.fwa:hover{background:rgba(37,211,102,.2)}
+
+/* ─── FOOTER ─── */
+footer{background:var(--card);border-top:1px solid var(--border);padding:60px 48px 28px}
+.footer-inner{max-width:1200px;margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:60px;margin-bottom:48px}
+.footer-brand{font-family:'Syne',sans-serif;font-size:20px;font-weight:800;color:var(--white);margin-bottom:12px}
+.footer-brand span{color:var(--pink)}
+.footer-desc{font-size:13px;color:var(--muted);line-height:1.8;margin-bottom:20px}
+.footer-socials{display:flex;gap:10px}
+.fsoc{width:36px;height:36px;border:1px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--muted);text-decoration:none;transition:all .2s}
+.fsoc:hover{border-color:var(--pink);color:var(--pink)}
+.footer-col h4{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--pink);margin-bottom:16px}
+.flinks{list-style:none;display:flex;flex-direction:column;gap:10px}
+.flinks a{text-decoration:none;font-size:13px;color:var(--muted);transition:color .2s}
+.flinks a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.fcopy{font-size:12px;color:rgba(102,102,102,.7)}
+.floc{font-size:12px;color:rgba(255,45,120,.5)}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  nav{padding:0 20px}
+  .nav-links,.nav-cta{display:none}
+  .hero{padding:80px 20px 60px}
+  .hero-content{grid-template-columns:1fr;gap:40px}
+  .hero h1{font-size:46px}
+  .hero-right{display:none}
+  .section{padding:70px 20px}
+  .srv-grid,.why-grid{grid-template-columns:1fr 1fr}
+  .gallery-grid{grid-template-columns:1fr 1fr}
+  .gallery-big{grid-column:span 2}
+  .contact-layout,.footer-top{grid-template-columns:1fr}
+  footer{padding:48px 20px 24px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon">P&M</div>
+    <span class="nav-logo-name">Print <span>&</span> More</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">Why Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="https://wa.me/9613712267" target="_blank" class="nav-cta">💬 WhatsApp Us</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-bg-inner"></div>
+    <div class="hero-glow-1"></div>
+    <div class="hero-glow-2"></div>
+    <div class="hero-glow-3"></div>
+  </div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-tag"><span class="hero-tag-dot"></span>All Things Custom Made in Beirut</div>
+      <h1>Your Stylish<br><span class="g1">Print</span> <span class="g2">House.</span></h1>
+      <p class="hero-sub">From stickers to neon signs, packaging to textiles — everything custom made with the highest print quality in Lebanon. Whatever you can imagine, we can print it.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary">Get a Quote</a>
+        <a href="https://wa.me/9613712267" target="_blank" class="btn-wa">📱 wa.me/3712267</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-services-grid">
+        <div class="hs-card"><div class="hs-icon">📦</div><div class="hs-name">Packaging</div><div class="hs-sub">Custom boxes & bags</div></div>
+        <div class="hs-card"><div class="hs-icon">🖨️</div><div class="hs-name">3D Printing</div><div class="hs-sub">Any shape, any size</div></div>
+        <div class="hs-card"><div class="hs-icon">✨</div><div class="hs-name">UV Stickers</div><div class="hs-sub">Vibrant & durable</div></div>
+        <div class="hs-card"><div class="hs-icon">🖼️</div><div class="hs-name">Canvas</div><div class="hs-sub">Photo enlargements</div></div>
+        <div class="hs-card"><div class="hs-icon">💡</div><div class="hs-name">Neon Signs</div><div class="hs-sub">Custom LED neon</div></div>
+        <div class="hs-card"><div class="hs-icon">👕</div><div class="hs-name">T-Shirts</div><div class="hs-sub">DTF & sublimation</div></div>
+      </div>
+      <div class="hero-info-strip">
+        <div class="hi-item open"><span class="hi-dot"></span>Open Now</div>
+        <div class="hi-item">📍 Beirut</div>
+        <div class="hi-item">⭐ 4.6 · 45 reviews</div>
+        <div class="hi-item">📞 01 789 191</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item">UV Stickers<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Neon Signs<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Packaging<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">3D Printing<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">DTF Printing<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Canvas<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">T-Shirts<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Photo Frames<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Cutting Vinyl<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Textile Printing<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Banners<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Hot Stamping Foil<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">UV Stickers<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Neon Signs<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Packaging<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">3D Printing<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">DTF Printing<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Canvas<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">T-Shirts<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Photo Frames<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Cutting Vinyl<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Textile Printing<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Banners<span class="ticker-sep">✦</span></span>
+    <span class="ticker-item">Hot Stamping Foil<span class="ticker-sep">✦</span></span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="section srv-section" id="services">
+  <div class="sec-inner">
+    <div class="sec-tag">What We Do</div>
+    <h2 class="sec-title">Everything Custom.<br><em>Everything Printed.</em></h2>
+    <p class="sec-sub">From a single sticker to a full packaging line — we handle it all with speed, quality, and precision. If you can design it, we can print it.</p>
+
+    <div class="srv-grid">
+      <div class="srv-card">
+        <div class="srv-emoji">📦</div>
+        <div class="srv-name">Packaging</div>
+        <div class="srv-desc">Custom boxes, bags, and packaging solutions. Branded, beautiful, and built to impress your customers on unboxing.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🖨️</div>
+        <div class="srv-name">3D Printing</div>
+        <div class="srv-desc">Turn any 3D design into a physical product. Prototypes, models, custom parts — printed with precision.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">✨</div>
+        <div class="srv-name">UV Stickers</div>
+        <div class="srv-desc">UV-printed stickers that are vibrant, waterproof, and scratch-resistant. Perfect for products, branding, and events.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🖼️</div>
+        <div class="srv-name">Canvas Printing</div>
+        <div class="srv-desc">Photo enlargements and artwork printed on high-quality canvas. Stunning wall art for homes and businesses.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🖼️</div>
+        <div class="srv-name">Photo Frames</div>
+        <div class="srv-desc">Custom photo frames in any size. Perfect gifts and interior decor pieces, personalised just the way you want.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">✂️</div>
+        <div class="srv-name">Cutting Vinyl</div>
+        <div class="srv-desc">Precision-cut vinyl for storefronts, vehicles, walls, and more. Any shape, any colour, any size.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">👕</div>
+        <div class="srv-name">T-Shirts & Textile</div>
+        <div class="srv-desc">DTF and sublimation printing on t-shirts, hoodies, bags, and any fabric. Full colour, full coverage, long lasting.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">💡</div>
+        <div class="srv-name">Neon Signs</div>
+        <div class="srv-desc">Custom LED neon signs for businesses, events, and homes. Any text, any shape, any colour — made to order.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🎨</div>
+        <div class="srv-name">DTF Printing</div>
+        <div class="srv-desc">Direct to Film transfers for clothing and textiles. Vibrant colours, soft feel, and no minimum order quantity.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🌟</div>
+        <div class="srv-name">Hot Stamping Foil</div>
+        <div class="srv-desc">Add metallic gold, silver, or holographic foil to packaging, cards, and stationery. Premium finishes that stand out.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🖼️</div>
+        <div class="srv-name">Posters & Banners</div>
+        <div class="srv-desc">Large format printing for indoor and outdoor use. Posters, window signs, banners, and displays printed to perfection.</div>
+      </div>
+      <div class="srv-card">
+        <div class="srv-emoji">🏷️</div>
+        <div class="srv-name">Business Cards & More</div>
+        <div class="srv-desc">Business cards, flyers, brochures, and all your stationery needs. Fast turnaround, premium finishes.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery-sec" id="gallery">
+  <div class="sec-inner">
+    <div class="sec-tag">Our Work</div>
+    <h2 class="sec-title">Made in <em>Beirut.</em></h2>
+    <p class="sec-sub">A glimpse of what we create every day — stickers, signs, packaging, prints, and everything in between.</p>
+
+    <div class="gallery-grid">
+      <div class="gallery-cell gallery-big">
+        <img src="https://www.beirut.com/wp-content/uploads/2023/03/2035.png" alt="Print & More Beirut" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">Our Studio</span></div>
+      </div>
+      <div class="gallery-cell">
+        <img src="https://images.unsplash.com/photo-1562654501-a0ccc0fc3fb1?w=600&q=80" alt="Neon Signs" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">Neon Signs</span></div>
+      </div>
+      <div class="gallery-cell">
+        <img src="https://images.unsplash.com/photo-1589363460779-cd717d2ed8fa?w=600&q=80" alt="Stickers" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">UV Stickers</span></div>
+      </div>
+      <div class="gallery-cell">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Packaging" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">Custom Packaging</span></div>
+      </div>
+      <div class="gallery-cell">
+        <img src="https://images.unsplash.com/photo-1503792501406-2c40da09e1e2?w=600&q=80" alt="T-Shirts" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">T-Shirt Printing</span></div>
+      </div>
+      <div class="gallery-cell">
+        <img src="https://images.unsplash.com/photo-1586281380117-5a60ae2050cc?w=600&q=80" alt="Canvas" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">Canvas & Frames</span></div>
+      </div>
+      <div class="gallery-cell">
+        <img src="https://images.unsplash.com/photo-1612198188060-c7c2a3b66eae?w=600&q=80" alt="3D Printing" loading="lazy" />
+        <div class="gallery-cell-overlay"><span class="gallery-cell-label">3D Printing</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section why-sec" id="about">
+  <div class="sec-inner">
+    <div class="sec-tag">Why Print & More</div>
+    <h2 class="sec-title">Quality That <em>Speaks.</em></h2>
+    <p class="sec-sub">We are not just a print shop. We are your creative partner, turning every idea into something tangible and impressive.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <div class="why-title">Fast Turnaround</div>
+        <div class="why-text">We know your deadlines matter. Most orders are processed and ready faster than anywhere else in Beirut.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🎨</div>
+        <div class="why-title">Newest Digital Technology</div>
+        <div class="why-text">We use the latest digital printing technology to deliver the highest quality output on any material.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">📦</div>
+        <div class="why-title">Everything Under One Roof</div>
+        <div class="why-text">From stickers to neon signs to 3D prints — no need to go anywhere else. We handle it all in Beirut.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💬</div>
+        <div class="why-title">Direct WhatsApp Access</div>
+        <div class="why-text">Message us directly on WhatsApp for quotes, artwork review, and order updates. Fast, personal, and easy.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⭐</div>
+        <div class="why-title">4.6 Stars · 45 Reviews</div>
+        <div class="why-text">Trusted by hundreds of businesses and individuals across Lebanon for quality and reliability.</div>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🇱🇧</div>
+        <div class="why-title">Proudly Made in Beirut</div>
+        <div class="why-text">Everything is produced locally in our Beirut studio. Supporting local and delivering global quality.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-sec" id="contact">
+  <div class="sec-inner">
+    <div class="sec-tag">Get In Touch</div>
+    <h2 class="sec-title">Ready to <em>Print?</em></h2>
+    <p class="sec-sub">Send us your idea and we will take it from there. Quick quote, fast turnaround, premium results.</p>
+
+    <div class="contact-layout">
+      <div class="contact-info">
+        <div class="ci-item">
+          <div class="ci-icon">📱</div>
+          <div>
+            <div class="ci-label">WhatsApp</div>
+            <div class="ci-value"><a href="https://wa.me/9613712267">wa.me/3712267</a> · +961 3 712 267</div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">📞</div>
+          <div>
+            <div class="ci-label">Phone</div>
+            <div class="ci-value"><a href="tel:01789191">01 789 191</a></div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">📍</div>
+          <div>
+            <div class="ci-label">Location</div>
+            <div class="ci-value">Ivoire Center, Bloc B, 6th Floor<br>Beirut, Lebanon<br><span style="color:var(--muted);font-size:12px">Near Lebanese American University</span></div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">🕐</div>
+          <div>
+            <div class="ci-label">Hours</div>
+            <div class="ci-value">Open Daily · Closes 5:00 PM</div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">📸</div>
+          <div>
+            <div class="ci-label">Instagram</div>
+            <div class="ci-value"><a href="https://instagram.com/printandmore.intl" target="_blank">@printandmore.intl</a><br><span style="color:var(--muted);font-size:12px">3,183 followers · 139 posts</span></div>
+          </div>
+        </div>
+        <div class="ci-item">
+          <div class="ci-icon">📘</div>
+          <div>
+            <div class="ci-label">Facebook</div>
+            <div class="ci-value"><a href="https://facebook.com/PrintandMore" target="_blank">Print & More</a><br><span style="color:var(--muted);font-size:12px">5,700+ followers</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div class="cf-title">Request a Quote</div>
+        <div class="form-row">
+          <div><label class="flabel">Your Name</label><input class="finput" placeholder="Malik Assi" /></div>
+          <div><label class="flabel">Phone / WhatsApp</label><input class="finput" placeholder="+961 71 000 000" /></div>
+        </div>
+        <div class="form-row full">
+          <div>
+            <label class="flabel">Service Needed</label>
+            <select class="fselect">
+              <option>UV Stickers</option>
+              <option>Neon Signs</option>
+              <option>Packaging</option>
+              <option>3D Printing</option>
+              <option>DTF / Textile Printing</option>
+              <option>Canvas Printing</option>
+              <option>T-Shirts</option>
+              <option>Photo Frames</option>
+              <option>Cutting Vinyl</option>
+              <option>Hot Stamping Foil</option>
+              <option>Posters / Banners</option>
+              <option>Business Cards</option>
+              <option>Other / Multiple</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row full">
+          <div><label class="flabel">Tell Us About Your Order</label><textarea class="ftextarea" placeholder="Describe what you need — quantity, size, material, design notes..."></textarea></div>
+        </div>
+        <button class="fsubmit" onclick="submitQuote()">Send Quote Request</button>
+        <div class="f-or">or message us directly</div>
+        <a href="https://wa.me/9613712267" target="_blank" class="fwa">💬 WhatsApp +961 3 712 267</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">Print <span>&</span> More</div>
+        <p class="footer-desc">All things custom made in Beirut. Everything from stickers to neon signs — packaging, printing, textile, DTF, UV, 3D and more. Your stylish print house.</p>
+        <div class="footer-socials">
+          <a href="https://instagram.com/printandmore.intl" target="_blank" class="fsoc">📸</a>
+          <a href="https://facebook.com/PrintandMore" target="_blank" class="fsoc">📘</a>
+          <a href="https://wa.me/9613712267" target="_blank" class="fsoc">💬</a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul class="flinks">
+          <li><a href="#services">UV Stickers</a></li>
+          <li><a href="#services">Neon Signs</a></li>
+          <li><a href="#services">Packaging</a></li>
+          <li><a href="#services">3D Printing</a></li>
+          <li><a href="#services">DTF & Textile</a></li>
+          <li><a href="#services">Canvas & Frames</a></li>
+          <li><a href="#services">T-Shirts</a></li>
+          <li><a href="#services">Cutting Vinyl</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="flinks">
+          <li><a href="https://wa.me/9613712267">wa.me/3712267</a></li>
+          <li><a href="tel:01789191">01 789 191</a></li>
+          <li><a href="#contact">Get a Quote</a></li>
+          <li><a href="https://instagram.com/printandmore.intl" target="_blank">@printandmore.intl</a></li>
+          <li><a href="#about">Why Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="fcopy">© 2024 Print & More Beirut. All rights reserved.</div>
+      <div class="floc">📍 Ivoire Center, Beirut, Lebanon</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+var nav = document.getElementById('nav');
+window.addEventListener('scroll',function(){
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',function(e){
+    var t=document.querySelector(this.getAttribute('href'));
+    if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}
+  });
+});
+
+function submitQuote(){
+  var name = document.querySelector('.finput').value;
+  if(!name){alert('Please enter your name.');return;}
+  alert('Thank you! We will contact you shortly on WhatsApp. You can also reach us directly at wa.me/3712267');
+}
+
+// Fade in on scroll
+var obs = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)';}
+  });
+},{threshold:0.08});
+document.querySelectorAll('.srv-card,.why-card,.ci-item,.gallery-cell').forEach(function(el){
+  el.style.opacity='0';el.style.transform='translateY(20px)';
+  el.style.transition='opacity .5s ease, transform .5s ease';
+  obs.observe(el);
+});
+</script>
+</body>
+</html>
